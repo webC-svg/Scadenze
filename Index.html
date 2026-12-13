@@ -303,7 +303,7 @@ function createNext(oldId){
   if(!old) return;
   var imp = document.getElementById('nextImporto').value==='' ? old.importo : Number(document.getElementById('nextImporto').value);
   var d = document.getElementById('nextData').value;
-  items.push({id:Date.now().toString(),nome:old.nome,categoria:old.categoria,tipo:old.tipo,importo:imp,stato:'da_pagare',data:d,dataPag:'',inizio:old.inizio||'',fine:old.fine||'',cadenza:old.cadenza,customMesi:old.customMesi,totPrestito:old.totPrestito||'',rateTot:old.rateTot||'',ratePag:old.ratePag||'',note:'Creata da '+old.data+' - MODIFICABILE',auto:old.auto});
+  items.push({id:Date.now().toString(),nome:old.nome,categoria:old.categoria,tipo:old.tipo,importo:imp,stato:'da_pagare',data:d,[STRIPPED]',inizio:old.inizio||'',fine:old.fine||'',cadenza:old.cadenza,customMesi:old.customMesi,totPrestito:old.totPrestito||'',rateTot:old.rateTot||'',ratePag:old.ratePag||'',note:'Creata da '+old.data+' - MODIFICABILE',auto:old.auto});
   saveData(); closePay(); render();
   alert('Prossima scadenza creata: '+d+' - '+fmt(imp)+'. Puoi modificarla quando vuoi.');
 }
